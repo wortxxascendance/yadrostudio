@@ -1,1 +1,0 @@
-self.__SSG_MANIFEST=new Set(["\u002Fkompyuternoe-zrenie\u002F[slug]","\u002Fresheniya\u002F[slug]","\u002Fsozdanie-sajtov\u002F[slug]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
